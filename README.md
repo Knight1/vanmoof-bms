@@ -476,7 +476,7 @@ No `"DynaPack"` prefix needed.
 
 ### Log Reading
 
-The PBU tool supports reading the BMS event log over CAN. The protocol is:
+The BMS supports reading its event log over CAN. The protocol is:
 
 1. Send DynaPack prefix + cmd `0x1A` on `0x1082FF00` to request the log entry count.
    Reply: uint16 LE at bytes 0-1 of the response frame.
